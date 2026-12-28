@@ -1,0 +1,280 @@
+<div class="loader" id="loader">
+  <span>FARMERS</span>
+  <small>INDIAN BAR & GRILL</small>
+</div>
+
+
+<header class="navbar">
+  <a href="#" class="logo">FARMERS<span>.</span><small>INDIAN BAR & GRILL</small></a>
+
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
+  <nav class="nav-links">
+    <a href="#home">HOME</a>
+    <a href="#menu">OUR MENU</a>
+    <a href="#story">OUR STORY</a>
+    <a href="#gallery">GALLERY</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+
+  <a href="#menu" class="nav-btn">EXPLORE MENU ↗</a>
+</header> <main>
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="eyebrow">✦ AUTHENTIC INDIAN FLAVOURS ✦</span>
+      <h1>THE ART OF<br><em>INDIAN GRILL.</em></h1>
+      <p>Bold spices. Authentic recipes. Unforgettable flavours.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="gold-btn">DISCOVER OUR MENU ↗</a>
+        <a href="#story" class="text-btn">OUR STORY →</a>
+      </div>
+    </div>
+    <div class="hero-bottom">
+      <span>WEST BROMWICH · UNITED KINGDOM</span>
+      <span>GOOD FOOD. GREAT MOMENTS.</span>
+    </div>
+    <div class="hero-number">01 / 04</div>
+  </section><section class="intro" id="story">
+    <div class="intro-image">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1000" alt="Grilled food platter">
+      <span class="image-label">MADE WITH PASSION</span>
+    </div>
+    <div class="intro-copy">
+      <span class="eyebrow">A TASTE OF TRADITION</span>
+      <h2>Where every<br>flavour tells a <em>story.</em></h2>
+      <p>Discover the rich flavours of Indian cuisine, inspired by traditional spices, vibrant ingredients and the art of grilling.</p>
+      <a href="#menu" class="underlined">EXPLORE OUR FOOD ↗</a>
+    </div>
+  </section>
+  
+<section class="gallery-section" id="gallery">
+  <div class="gallery-heading">
+    <span class="eyebrow">A VISUAL FEAST</span>
+    <h2>Moments & <em>Flavours</em></h2>
+    <p>Explore the colours, craft and flavours of our kitchen.</p>
+  </div><div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900" alt="Grilled food">
+    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=900" alt="Indian curry">
+    <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=900" alt="Butter chicken">
+    <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=900" alt="Mixed grill">
+    <img src="https://images.unsplash.com/photo-1567337710282-00832b415979?w=900" alt="Indian food">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900" alt="Restaurant interior">
+  </div>
+</section>
+
+  <section class="menu-section" id="menu">
+    <div class="section-heading">
+      <span class="eyebrow">MADE TO BE SAVOURED</span>
+      <h2>THE <em>MENU.</em></h2>
+      <p>A little taste of what makes us special.</p>
+    </div>
+
+    <div class="categories">
+      <button class="category active" data-filter="all">ALL</button>
+      <button class="category" data-filter="grill">TANDOORI & GRILL</button>
+      <button class="category" data-filter="curry">CURRIES</button>
+      <button class="category" data-filter="biryani">BIRYANI</button>
+      <button class="category" data-filter="vegetarian">VEGETARIAN</button>
+    </div><div class="food-grid">
+      </div>
+      <article class="food-card" data-category="grill" onclick="openDish(this)">
+        <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=700" alt="Mixed grill">
+        <div class="food-info">
+          <span class="food-tag">SIGNATURE SELECTION</span>
+          <h3>Mixed Grill Platter</h3>
+          <p>A tempting selection of Indian-style grilled favourites.</p>
+          <span class="price">Call for price</span>
+        </div>
+      </article>
+
+     <article class="food-card" data-category="curry" onclick="openDish(this)">
+        <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=700" alt="Butter chicken">
+        <div class="food-info">
+          <span class="food-tag">CLASSIC FAVOURITE</span>
+          <h3>Butter Chicken</h3>
+          <p>Rich, creamy and full of aromatic Indian flavours.</p>
+          <span class="price">Call for price</span>
+        </div>
+      </article> <article class="food-card" data-category="grill">
+        <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=700" alt="Chicken tikka">
+        <div class="food-info">
+          <span class="food-tag">FROM THE GRILL</span>
+          <h3>Chicken Tikka</h3>
+          <p>Marinated chicken with a delicious smoky finish.</p>
+          <span class="price">Call for price</span>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="biryani">
+      <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=700" alt="Chicken Biryani">
+        <div class="food-info">
+          <span class="food-tag">RICE SPECIAL</span>
+          <h3>Chicken Biryani</h3>
+          <p>Fragrant basmati rice with traditional spices.</p>
+          <span class="price">Call for price</span>
+        </div>
+      </article><article class="food-card" data-category="curry">
+        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=700" alt="Indian lamb curry">
+        <div class="food-info">
+          <span class="food-tag">RICH & FLAVOURFUL</span>
+          <h3>Lamb Curry</h3>
+          <p>Tender lamb cooked in a warming spiced sauce.</p>
+          <span class="price">Call for price</span>
+        </div>
+      </article>
+
+      <article class="food-card" data-category="vegetarian">
+        <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=700" alt="Paneer">
+        <div class="food-info">
+          <span class="food-tag">VEGETARIAN</span>
+          <h3>Paneer Tikka</h3>
+          <p>Indian cottage cheese with aromatic spices.</p>
+          <span class="price">Call for price</span>
+        </div>
+      </article>
+    </div><p class="menu-note">Illustrative menu selection. Please contact the restaurant to confirm dishes, availability and prices.</p>
+  </section>
+
+  <section class="experience">
+    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1400" alt="Food cooking on a grill">
+    <div class="experience-text">
+      <span class="eyebrow">THE PERFECT BLEND</span>
+      <h2>SPICE. FIRE.<br><em>PERFECTION.</em></h2>
+      <p>Every meal deserves to be an experience.</p>
+      <a href="#contact" class="gold-btn">COME VISIT US ↗</a>
+    </div>
+  </section>
+
+<section class="contact-section" id="contact">
+  <span class="eyebrow">COME & EXPERIENCE</span>
+
+  <h2>YOUR NEXT<br><em>FOOD EXPERIENCE.</em></h2>
+
+    <a href="tel:01212945945" class="outline-btn">
+      CALL US
+    </a>
+  </div>
+
+  <div class="contact-details">
+    <div>
+      <span>FIND US</span>
+      <p>161 Greets Green Road,<br>West Bromwich, B70 9ET</p>
+    </div>
+
+    <div>
+      <span>GET IN TOUCH</span>
+      <p>Call us for enquiries and reservations.</p>
+    </div>
+  </div>
+</section>
+<footer>
+  <a href="#home" class="logo">FARMERS<span>.</span></a>
+  <p>INDIAN BAR & GRILL · WEST BROMWICH</p>
+  <span>© 2026 FARMERS. ALL RIGHTS RESERVED.</span>
+</footer>
+
+<script>
+window.addEventListener("load", () => {
+  setTimeout(() => {
+    document.getElementById("loader").classList.add("hide");
+  }, 800);
+});const filters = document.querySelectorAll(".category");
+const cards = document.querySelectorAll(".food-card");
+
+filters.forEach(button => {
+  button.addEventListener("click", () => {
+    filters.forEach(item => item.classList.remove("active"));
+    button.classList.add("active");
+
+    const selected = button.dataset.filter;
+
+    cards.forEach(card => {
+      card.style.display =
+        selected === "all" || card.dataset.category === selected
+        ? "block" : "none";
+    });
+  });
+});
+</script>
+<div id="dishPopup" class="dish-popup">
+  <div class="popup-content">
+    <button onclick="closeDish()" class="popup-close">✕</button>
+    <img id="popupImage" src="" alt="">
+    <h2 id="popupTitle"></h2>
+    <p id="popupDescription"></p>
+    <span id="popupPrice"></span>
+  </div>
+</div>  BOOK A TABLE
+</button>
+
+<div id="bookingPopup" class="booking-popup">
+  <div class="booking-box">
+    <button id="closeBooking" class="booking-close">✕</button>
+
+    <span class="food-tag">FARMERS EXPERIENCE</span>
+    <h2>Reserve Your Table</h2>
+    <p>Join us for an unforgettable dining experience.</p>
+
+    <form id="bookingForm">
+      <input type="text" id="guestName" placeholder="Your Name" required>
+
+      <input type="tel" id="guestPhone" placeholder="Phone Number" required><input type="date" id="bookingDate" required>
+
+      <select id="bookingTime" required>
+        <option value="">Select Time</option>
+        <option>12:00 PM</option>
+        <option>1:00 PM</option>
+        <option>2:00 PM</option>
+        <option>5:00 PM</option>
+        <option>6:00 PM</option>
+        <option>7:00 PM</option>
+        <option>8:00 PM</option>
+        <option>9:00 PM</option>
+      </select><select id="guestCount" required>
+        <option value="">Number of Guests</option>
+        <option>1 Guest</option>
+        <option>2 Guests</option>
+        <option>3 Guests</option>
+        <option>4 Guests</option>
+        <option>5 Guests</option>
+        <option>6 Guests</option>
+        <option>7+ Guests</option>
+      </select>
+
+      <button type="submit" class="booking-submit">
+        REQUEST A BOOKING
+      </button>
+    </form>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <a href="#home" class="logo">
+        FARMERS<span>.</span>
+        <small>INDIAN BAR & GRILL</small>
+      </a>
+      <p>Bringing people together through the love of great Indian food.</p>
+    </div>    <div class="footer-links">
+      <h3>EXPLORE</h3>
+      <a href="#home">Home</a>
+      <a href="#story">Our Story</a>
+      <a href="#menu">Our Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-links">
+      <h3>VISIT US</h3>
+      <p>West Bromwich, UK</p>
+      <a href="#contact">Contact & Directions ↗</a>
+      <a href="#bookingPopup" onclick="document.getElementById('bookingPopup').classList.add('active'); return false;">Reserve a Table</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 FARMERS INDIAN BAR & GRILL</p>
+    <a href="#home">BACK TO TOP ↑</a>
+  </div>
+</footer>
